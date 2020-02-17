@@ -1,0 +1,1 @@
+The project's wiki is over [https://wiki.codeselfstudy.com/codeselfstudy/technologies.html]). To edit the wiki, make a pull request [here](https://github.com/codeselfstudy/codeselfstudy_wiki).
